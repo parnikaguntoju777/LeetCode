@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/parnikaguntoju777/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/parnikaguntoju777/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/parnikaguntoju777/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0090-subsets-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -78,8 +79,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/parnikaguntoju777/LeetCode/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0090-subsets-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/parnikaguntoju777/LeetCode/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
