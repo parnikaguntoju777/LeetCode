@@ -70,4 +70,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0087-scramble-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0087-scramble-string) |
+## Math
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/parnikaguntoju777/LeetCode/tree/master/0089-gray-code) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/parnikaguntoju777/LeetCode/tree/master/0089-gray-code) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/parnikaguntoju777/LeetCode/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
