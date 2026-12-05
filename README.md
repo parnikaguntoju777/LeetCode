@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/parnikaguntoju777/LeetCode/tree/master/0085-maximal-rectangle) |
+| [0087-scramble-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0087-scramble-string) |
 ## Matrix
 |  |
 | ------- |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/parnikaguntoju777/LeetCode/tree/master/0075-sort-colors) |
+## String
+|  |
+| ------- |
+| [0087-scramble-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0087-scramble-string) |
 <!---LeetCode Topics End-->
