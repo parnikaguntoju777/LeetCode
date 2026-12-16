@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/parnikaguntoju777/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0047-permutations-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0047-permutations-ii) |
 | [0074-search-a-2d-matrix](https://github.com/parnikaguntoju777/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/parnikaguntoju777/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/parnikaguntoju777/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/parnikaguntoju777/LeetCode/tree/master/0088-merge-sorted-array) |
 ## Quicksort
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0022-generate-parentheses) |
+| [0047-permutations-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0047-permutations-ii) |
 | [0089-gray-code](https://github.com/parnikaguntoju777/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0093-restore-ip-addresses) |
