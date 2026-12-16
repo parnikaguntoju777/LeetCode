@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/parnikaguntoju777/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/parnikaguntoju777/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/parnikaguntoju777/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0085-maximal-rectangle](https://github.com/parnikaguntoju777/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0087-scramble-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/parnikaguntoju777/LeetCode/tree/master/0091-decode-ways) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0087-scramble-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/parnikaguntoju777/LeetCode/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0093-restore-ip-addresses) |
@@ -129,4 +132,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
