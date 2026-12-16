@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0022-generate-parentheses) |
 | [0085-maximal-rectangle](https://github.com/parnikaguntoju777/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0087-scramble-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/parnikaguntoju777/LeetCode/tree/master/0091-decode-ways) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0022-generate-parentheses) |
 | [0087-scramble-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/parnikaguntoju777/LeetCode/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0093-restore-ip-addresses) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0022-generate-parentheses) |
 | [0089-gray-code](https://github.com/parnikaguntoju777/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0093-restore-ip-addresses) |
@@ -122,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/parnikaguntoju777/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/parnikaguntoju777/LeetCode/tree/master/0098-validate-binary-search-tree) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/parnikaguntoju777/LeetCode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
