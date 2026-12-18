@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/parnikaguntoju777/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0097-interleaving-string) |
+| [0509-fibonacci-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0509-fibonacci-number) |
 ## Matrix
 |  |
 | ------- |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/parnikaguntoju777/LeetCode/tree/master/0048-rotate-image) |
 | [0089-gray-code](https://github.com/parnikaguntoju777/LeetCode/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/parnikaguntoju777/LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [0509-fibonacci-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/parnikaguntoju777/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Backtracking
 |  |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/parnikaguntoju777/LeetCode/tree/master/0143-reorder-list) |
+| [0509-fibonacci-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/parnikaguntoju777/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Breadth-First Search
 |  |
@@ -187,4 +190,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/parnikaguntoju777/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/parnikaguntoju777/LeetCode/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/parnikaguntoju777/LeetCode/tree/master/0102-binary-tree-level-order-traversal) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
