@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/parnikaguntoju777/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/parnikaguntoju777/LeetCode/tree/master/0283-move-zeroes) |
 ## Two Pointers
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/parnikaguntoju777/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0509-fibonacci-number) |
 ## Matrix
 |  |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/parnikaguntoju777/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 ## Math
 |  |
 | ------- |
@@ -161,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/parnikaguntoju777/LeetCode/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -272,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/parnikaguntoju777/LeetCode/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/parnikaguntoju777/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -302,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
@@ -333,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
