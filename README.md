@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/parnikaguntoju777/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/parnikaguntoju777/LeetCode/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/parnikaguntoju777/LeetCode/tree/master/0146-lru-cache) |
 ## Stack
 |  |
 | ------- |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/parnikaguntoju777/LeetCode/tree/master/0146-lru-cache) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -344,4 +346,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/parnikaguntoju777/LeetCode/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/parnikaguntoju777/LeetCode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
