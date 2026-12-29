@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/parnikaguntoju777/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/parnikaguntoju777/LeetCode/tree/master/0283-move-zeroes) |
+| [1094-car-pooling](https://github.com/parnikaguntoju777/LeetCode/tree/master/1094-car-pooling) |
 ## Two Pointers
 |  |
 | ------- |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/parnikaguntoju777/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/parnikaguntoju777/LeetCode/tree/master/0088-merge-sorted-array) |
+| [1094-car-pooling](https://github.com/parnikaguntoju777/LeetCode/tree/master/1094-car-pooling) |
 ## Quicksort
 |  |
 | ------- |
@@ -354,4 +356,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/parnikaguntoju777/LeetCode/tree/master/0146-lru-cache) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/parnikaguntoju777/LeetCode/tree/master/1094-car-pooling) |
+## Simulation
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/parnikaguntoju777/LeetCode/tree/master/1094-car-pooling) |
+## Prefix Sum
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/parnikaguntoju777/LeetCode/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
