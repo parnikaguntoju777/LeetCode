@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/parnikaguntoju777/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/parnikaguntoju777/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/parnikaguntoju777/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/parnikaguntoju777/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/parnikaguntoju777/LeetCode/tree/master/0283-move-zeroes) |
 | [1094-car-pooling](https://github.com/parnikaguntoju777/LeetCode/tree/master/1094-car-pooling) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0132-palindrome-partitioning-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/parnikaguntoju777/LeetCode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
+| [0152-maximum-product-subarray](https://github.com/parnikaguntoju777/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0509-fibonacci-number) |
 ## Matrix
 |  |
