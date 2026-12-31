@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/parnikaguntoju777/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/parnikaguntoju777/LeetCode/tree/master/0165-compare-version-numbers) |
+| [0166-fraction-to-recurring-decimal](https://github.com/parnikaguntoju777/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 ## Math
 |  |
 | ------- |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/parnikaguntoju777/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/parnikaguntoju777/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/parnikaguntoju777/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0166-fraction-to-recurring-decimal](https://github.com/parnikaguntoju777/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0509-fibonacci-number](https://github.com/parnikaguntoju777/LeetCode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/parnikaguntoju777/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Backtracking
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/parnikaguntoju777/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/parnikaguntoju777/LeetCode/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/parnikaguntoju777/LeetCode/tree/master/0149-max-points-on-a-line) |
+| [0166-fraction-to-recurring-decimal](https://github.com/parnikaguntoju777/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
